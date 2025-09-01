@@ -1,0 +1,183 @@
+/* LG SCREEN */
+/* 1024 --- 1148 --- 1500px */
+
+@media (max-width: 72rem) {
+    /* 1148px */
+    html {
+        /* 9px */
+        font-size: 56.25%;
+    }
+}
+
+@media (max-width: 64rem) {
+    /* 1024px */
+    html {
+        /* 8px */
+        font-size: 50%;
+    }
+
+    
+    .header-container .hero-section-container .hero-container-content .hero-heading-text h1 {
+        font-size: 4rem;
+        margin-bottom: 2rem;
+    }
+}
+
+
+@media (max-width: 58rem) {
+    /* 920px */
+    html {
+        /* 7px */
+        font-size: 44%;
+    }
+}
+
+@media (max-width: 58rem) {
+    /* 920px */
+    html {
+        /* 7px */
+        font-size: 44%;
+    }
+
+    
+    .main-section-container .main-section-container .main-section-text h2 {
+        font-size: 3rem;
+    }
+
+    .our-work-section .our-work-content .our-work-gallery {
+        grid-template-columns: repeat(3, 1fr);
+        column-gap: 2rem;
+        row-gap: 1rem;
+    }
+}
+
+/*  TABLET*/ 
+@media (max-width: 48rem) {
+    /* 1148px */
+    html {
+        /* 9px */
+        font-size: 44%;
+    }
+
+    .header-container .header-content-container .header-list-container {
+        display: none;
+    }
+
+    
+    .header-container .header-content-container .right-section-container {
+        display: none;
+    }
+
+    #barBtn {
+        display: block;
+    }
+
+    .header-container .hero-section-container .hero-container-content .hero-heading-text h1 {
+        font-size: 3rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .service-content-container .service-content .service-content-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .header-container .hero-section-container .hero-container-content .hero-heading-text p {
+        color:var(--gray-color);
+        line-height: 1.2;
+        font-weight: 500;
+    }
+
+    .our-work-section .our-work-content .our-work-gallery {
+        grid-template-columns: repeat(2, 1fr);
+        column-gap: 2rem;
+        row-gap: 1rem;
+    }
+
+    .want-our-help .want-help-content h2 {
+        font-size: 2rem;
+        color: var(--secondary-color);
+   }
+
+
+
+   .header-container .hero-section-container .hero-container-content {
+        margin-top: 5rem;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 2rem;
+   }
+
+   
+    .header-container .hero-section-container .hero-container-content .hero-section-image img {
+        display: none;
+    }
+
+    .main-section-container {
+    margin-top: 4rem;
+   }
+
+   .main-section-container .main-section-container {
+      grid-template-columns:  1fr ;  
+      gap: 3rem;
+   }
+
+   .main-section-container .main-section-container .main-content-image img {
+    display: none;
+   }
+
+   .customers-review .constomer-content .customer-grid-container {
+        grid-template-columns: repeat(1, 1fr);
+        column-gap: 3rem;
+    }
+
+    .want-our-help .want-help-content h2 {
+    margin-top: 1rem;
+    font-size: 2rem;
+    color: var(--secondary-color);
+   }
+
+   .our-work-section .our-work-content .our-work-gallery {
+        grid-template-columns: repeat(1, 1fr);
+        column-gap: 2rem;
+        row-gap: 2rem;
+    }
+}
+
+@media (max-width: 30rem) {
+    /* 1148px */
+    html {
+        /* 6px */
+        font-size: 38%;
+    }
+
+    .cta-section-container .cta-content {
+        grid-template-columns:  1fr;
+    }
+
+    .customers-review .constomer-content .customer-grid-container {
+        grid-template-columns: repeat(1, 1fr);
+        column-gap: 3rem;
+    }
+
+    .our-work-section .our-work-content .our-work-gallery {
+        grid-template-columns: repeat(1, 1fr);
+        column-gap: 2rem;
+        row-gap: 2rem;
+    }
+
+    .want-our-help {
+        margin-top: 5rem;
+    }
+    .want-our-help .want-help-content {
+        grid-template-columns:  1fr;
+    }
+
+    .want-our-help .want-help-content .view-more  {
+        margin-top: 1rem;
+    }
+
+    .cta-section-container .cta-content {
+        grid-template-columns: 1fr;
+    }
+}
+
